@@ -1,5 +1,7 @@
 # One Size Fits All? Comparing Foundation and Task-specific Models for Retinal Fluid Segmentation
 
+**Our paper is out! Sun X, You S, Sun S, Cai CX, Abraham J, Yen PY, Zhang L. One Size Fits All? Comparing Foundation and Task-specific Models for Retinal Fluid Segmentation. medRxiv [Preprint]. 2026 Apr 28:2026.04.26.26351792. doi: 10.64898/2026.04.26.26351792. PMID: 42094155; PMCID: PMC13142578.**
+
 **RetiFluidNet (task-specific)** vs **VisionFM (foundation)** for segmenting intraretinal fluid (IRF), subretinal fluid (SRF), and pigment epithelial detachment (PED) on OCT B-scans. Using the RETOUCH benchmark, we build two reproducible pipelines: TensorFlow for RetiFluidNet and PyTorch for VisionFM, run 3-fold cross-validation across Spectralis and Cirrus devices, and evaluate pixel-level accuracy (Acc, BAcc, Dice, IoU) and patient and slice level agreement via fluid-proportion quantification and ICC. Overall, RFN delivers consistently stronger segmentation accuracy and more stable fluid quantification than VFM with qualitative examples illustrating cleaner fluid boundaries.
 
 - **Pipelines:** Refer to the subfolders: **RetiFluidNet** for the task-specific model, and **VisionFM** for the foundation model. 
