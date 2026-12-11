@@ -1,6 +1,6 @@
 # One Size Fits All? Comparing Foundation and Task-specific Models for Retinal Fluid Segmentation
 
-**Our paper is out! Sun X, You S, Sun S, Cai CX, Abraham J, Yen PY, Zhang L. One Size Fits All? Comparing Foundation and Task-specific Models for Retinal Fluid Segmentation. medRxiv [Preprint]. 2026 Apr 28:2026.04.26.26351792. [doi](10.64898/2026.04.26.26351792). PMID: 42094155; PMCID: PMC13142578.**
+**Our paper is out! Sun X, You S, Sun S, Cai CX, Abraham J, Yen PY, Zhang L. One Size Fits All? Comparing Foundation and Task-specific Models for Retinal Fluid Segmentation. medRxiv [Preprint]. 2026 Apr 28:2026.04.26.26351792. doi: 10.64898/2026.04.26.26351792. PMID: 42094155; PMCID: PMC13142578.**
 Presented at AMIA 2026 Annual Symposium.
 
 
